@@ -8,7 +8,7 @@
 
 
 
-(....)
+> (....)
 
 First step is to create the Bezel element (starting from <element name="...."> until </element>, call it bezel and assign the right file name. Put a bezel with that file name (here juno_first_bezel.png) into that directory.
 
